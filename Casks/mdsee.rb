@@ -7,7 +7,7 @@ cask "mdsee" do
   desc "Quick Look markdown previews with a toggleable document graph"
   homepage "https://github.com/goodgord/mdsee"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "MDSee.app"
 
